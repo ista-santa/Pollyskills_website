@@ -1,0 +1,6 @@
+[2026-06-26 12:22:25] VERIFICATION EMAIL SENT TO: runda@gmail.com
+LINK: http://localhost/Polly/users/verify/f1bb4fc57fd7ad894eff9dee9c9a10a15124c1688627c97597cb610066acb065
+
+[2026-06-26 12:23:41] VERIFICATION EMAIL SENT TO: Nexoraartinternational@gmail.com
+LINK: http://localhost/Polly/users/verify/a574f658dd5caad1222684829c9b0910e95236e866829128421a78993d6fd372
+
